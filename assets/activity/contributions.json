@@ -1,12 +1,8 @@
 {
   "username": "Lichao-Lin",
   "source": "GitHub GraphQL contributionCalendar",
-  "generatedAt": "2026-12-02T15:19:00.980Z",
+  "generatedAt": "2026-12-03T19:59:03.116Z",
   "days": [
-    {
-      "date": "2026-11-02",
-      "contributionCount": 0
-    },
     {
       "date": "2026-11-03",
       "contributionCount": 0
@@ -125,6 +121,10 @@
     },
     {
       "date": "2026-12-02",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-03",
       "contributionCount": 0
     }
   ]
