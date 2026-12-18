@@ -5,7 +5,7 @@
 <p align="center"><strong>English</strong> &nbsp; / &nbsp; <a href="README.zh-CN.md">简体中文</a></p>
 <p align="center"><a href="#selected-work">Selected Work</a> &nbsp; / &nbsp; <a href="#activity">Activity</a> &nbsp; / &nbsp; <a href="#toolkit">Toolkit</a> &nbsp; / &nbsp; <a href="#research">Research</a></p>
 
-I work on machine learning, time-series forecasting and LLM evaluation, and build software for everyday use. This is a collection of my research experiments, open-source projects and systems work.
+Hi，I work on machine learning, time-series forecasting and LLM evaluation, and build software for everyday use. This is a collection of my research experiments, open-source projects and systems work.
 
 ---
 
