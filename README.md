@@ -92,7 +92,7 @@ More research tools: [research-scripts ↗](https://github.com/Lichao-Lin/resear
 
 | Area | Tools & practice |
 | :--- | :--- |
-| Programming & data | Python · SQL · C++ · Shell |
+| Programming & data | Python · SQL · C++ · Shell · rust |
 | Machine learning | PyTorch · scikit-learn · XGBoost · SHAP |
 | Research workflow | pandas · Data preparation · Statistical analysis · Forecast comparison · Visualization |
 | Systems & automation | Docker · Kubernetes · Servers · NAS · PLC |
